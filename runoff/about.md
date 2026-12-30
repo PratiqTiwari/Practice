@@ -1,4 +1,4 @@
-## About Runoff system of Voting ##
+## Why do we need this program? ##
 
 In a normal election, each voter chooses only one candidate.
 The candidate with the most votes wins, even if they receive less than
