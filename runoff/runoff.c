@@ -181,26 +181,15 @@ void tabulate(void)
 // Print the winner of the election, if there is one
 bool print_winner(void)
 {
-   int max_votes = 0;
-    //loop through candidates to to find max vote count
     for (int i = 0; i < candidate_count; i++)
     {
-        if(candidates[i].votes > max_votes)
-        {
-            max_votes = candidates[i].votes;
-        }
-    }
-
-    //printing winner/s having max votes
-    for (int i = 0; i < candidate_count; i++)
-    {
-        if (max_votes = candidates[i].votes)
+        if (candidates[i].votes > voter_count / 2.0)
         {
             printf("%s\n", candidates[i].name);
-            
+            return true;
         }
-
     }
+
     return false;
 }
 
